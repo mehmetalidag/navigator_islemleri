@@ -1,0 +1,26 @@
+# Flutter/Dart ile ilgili geçici dosyalar
+.dart_tool/
+.flutter-plugins
+.flutter-plugins-dependencies
+.packages
+.pub-cache/
+.pub/
+build/
+
+# Android ile ilgili gereksiz dosyalar
+.gradle/
+local.properties
+*.kwks
+*.keystore
+/android/app/src/main/res/values/strings.xml
+
+# iOS ile ilgili gereksiz dosyalar
+*.mode1v3
+*.mode2v3
+*.perspectivev3
+/ios/Flutter/Generated.xcconfig
+/ios/Flutter/flutter_export_environment.sh
+
+# İşletim sistemi kalıntıları
+.DS_Store
+Thumbs.db
